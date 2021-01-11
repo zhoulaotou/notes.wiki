@@ -3,12 +3,17 @@ ie8浏览器, 采用 ajaxSubmit 进行上传文件, 后台接口也需要特殊�
 ### 引入js
 ```<script src="/static/plugin/jquery-1.11.3/jquery-form.js"></script>```
 ### 前端写法
+注意标签的id, 在JS方法中有对应的值
 ```
 <div>
 	<form class="form-horizontal" method="post" id="general_table_form" enctype="multipart/form-data">
 		<input id="file" type="general_table_file" name="file" multiple="multiple" required>
 	</form>
 </div>
+```
+或使用封装好的标签
+```
+<@icol type="files" name="general_table" title="表格名称" required="true"/>
 ```
 ### js方法
 ```
